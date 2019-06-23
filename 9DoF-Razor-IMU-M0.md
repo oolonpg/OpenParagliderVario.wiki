@@ -9,3 +9,4 @@ The SparkFun MPU-9250 IMU Breakout features the latest 9-axis MEMS sensor from I
 `tools.bossac.path={runtime.tools.bossac-1.7.0-arduino3.path}`
 ### Sercom changes ... need COM for GPS
 > https://www.arduino.cc/en/Tutorial/SamdSercom
+> https://cdn.sparkfun.com/assets/learn_tutorials/5/6/7/sparkfun-9dof-razor-imu-v30-schematic.pdf
