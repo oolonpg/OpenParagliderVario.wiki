@@ -11,3 +11,10 @@ The SparkFun MPU-9250 IMU Breakout features the latest 9-axis MEMS sensor from I
 https://www.arduino.cc/en/Tutorial/SamdSercom
 
 https://cdn.sparkfun.com/assets/learn_tutorials/5/6/7/sparkfun-9dof-razor-imu-v30-schematic.pdf
+
+* sercom0 , PA10-PA11 , UART
+* sercom1 ,  , ??
+* sercom2
+* sercom3 , PA22-PA23 , I2C
+* sercom4 , PA12-PB10-PB11 , SPI (Legacy ICSP)
+* sercom5 , PB22-PB23 , UART (EDBG)
