@@ -6,6 +6,7 @@
 
 ## [Bosch Sensortec](https://www.bosch-sensortec.com/)
 
+* https://www.bosch-sensortec.com/products/motion-sensors/imus/
 * https://github.com/BoschSensortec
 
 * Sensor Fusion 
