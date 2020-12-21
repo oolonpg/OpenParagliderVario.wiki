@@ -1,4 +1,4 @@
-# [IMU] (https://en.wikipedia.org/wiki/Inertial_measurement_unit)(Inertial Measurement Unit)
+# [IMU](https://en.wikipedia.org/wiki/Inertial_measurement_unit)(Inertial Measurement Unit)
 
 ## [Invensense](https://invensense.tdk.com/)
 
