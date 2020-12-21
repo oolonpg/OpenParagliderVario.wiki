@@ -7,3 +7,4 @@
 ## [Bosch Sensortec](https://www.bosch-sensortec.com/)
 
 ### 
+### Sensor Fusion https://www.bosch-sensortec.com/software-tools/software/sensor-fusion-software/#bsxlite
